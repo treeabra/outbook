@@ -1,7 +1,103 @@
 {
-  "lastUpdated": "2026-11-08T12:55:04.497Z",
-  "totalBooks": 95,
+  "lastUpdated": "2026-11-15T13:36:55.268Z",
+  "totalBooks": 200,
   "books": [
+    {
+      "id": "1755da5b",
+      "title": "Valérie Perrin",
+      "publisher": "Europa Editions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "europa-editions_valrie-perrin.jpg",
+      "thumbFilename": "europa-editions_valrie-perrin.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "1755da5b",
+      "title": "Valérie Perrin",
+      "publisher": "Europa Editions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "europa-editions_valrie-perrin.jpg",
+      "thumbFilename": "europa-editions_valrie-perrin.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "4a245b7f",
+      "title": "Gianluca Gotto",
+      "publisher": "Europa Editions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "europa-editions_gianluca-gotto.jpg",
+      "thumbFilename": "europa-editions_gianluca-gotto.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "4a245b7f",
+      "title": "Gianluca Gotto",
+      "publisher": "Europa Editions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "europa-editions_gianluca-gotto.jpg",
+      "thumbFilename": "europa-editions_gianluca-gotto.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "d78d95a9",
+      "title": "Domenico Starnone",
+      "publisher": "Europa Editions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "europa-editions_domenico-starnone.jpg",
+      "thumbFilename": "europa-editions_domenico-starnone.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "0772507c",
+      "title": "Choi Jin-young",
+      "publisher": "Europa Editions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "europa-editions_choi-jin-young.jpg",
+      "thumbFilename": "europa-editions_choi-jin-young.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "63babd10",
+      "title": "Nahoko Uehashi",
+      "publisher": "Europa Editions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "europa-editions_nahoko-uehashi.jpg",
+      "thumbFilename": "europa-editions_nahoko-uehashi.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "63babd10",
+      "title": "Nahoko Uehashi",
+      "publisher": "Europa Editions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "europa-editions_nahoko-uehashi.jpg",
+      "thumbFilename": "europa-editions_nahoko-uehashi.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
     {
       "id": "fe48ca25",
       "title": "SORT BY",
@@ -12,7 +108,7 @@
       "hiresFilename": "grove-atlantic_sort-by.jpg",
       "thumbFilename": "grove-atlantic_sort-by.webp",
       "dateDiscovered": "2026-07-26",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "f95742e4",
@@ -24,7 +120,7 @@
       "hiresFilename": "grove-atlantic_german-diaries.jpg",
       "thumbFilename": "grove-atlantic_german-diaries.webp",
       "dateDiscovered": "2026-10-25",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "7f0cda84",
@@ -36,7 +132,451 @@
       "hiresFilename": "grove-atlantic_the-storms-to-come.jpg",
       "thumbFilename": "grove-atlantic_the-storms-to-come.webp",
       "dateDiscovered": "2026-11-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "81d0ae36",
+      "title": "The Notebook Trilogy",
+      "publisher": "Grove Atlantic",
+      "genres": [
+        "Literary & Historical Fiction"
+      ],
+      "hiresFilename": "grove-atlantic_the-notebook-trilogy.jpg",
+      "thumbFilename": "grove-atlantic_the-notebook-trilogy.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "96c9f5a1",
+      "title": "The Hunter",
+      "publisher": "Grove Atlantic",
+      "genres": [
+        "Literary & Historical Fiction"
+      ],
+      "hiresFilename": "grove-atlantic_the-hunter.jpg",
+      "thumbFilename": "grove-atlantic_the-hunter.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "2106f2cf",
+      "title": "Silent Bones",
+      "publisher": "Grove Atlantic",
+      "genres": [
+        "Literary & Historical Fiction"
+      ],
+      "hiresFilename": "grove-atlantic_silent-bones.jpg",
+      "thumbFilename": "grove-atlantic_silent-bones.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "6a2f45e8",
+      "title": "Fabrications",
+      "publisher": "Grove Atlantic",
+      "genres": [
+        "Literary & Historical Fiction"
+      ],
+      "hiresFilename": "grove-atlantic_fabrications.jpg",
+      "thumbFilename": "grove-atlantic_fabrications.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "b79059ac",
+      "title": "Tell Me Something True",
+      "publisher": "Grove Atlantic",
+      "genres": [
+        "Literary & Historical Fiction"
+      ],
+      "hiresFilename": "grove-atlantic_tell-me-something-true.jpg",
+      "thumbFilename": "grove-atlantic_tell-me-something-true.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "9d253ec9",
+      "title": "This Door of the Seas",
+      "publisher": "Grove Atlantic",
+      "genres": [
+        "Literary & Historical Fiction"
+      ],
+      "hiresFilename": "grove-atlantic_this-door-of-the-seas.jpg",
+      "thumbFilename": "grove-atlantic_this-door-of-the-seas.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "69e5b2fc",
+      "title": "Heart of a Dog",
+      "publisher": "Grove Atlantic",
+      "genres": [
+        "Literary & Historical Fiction"
+      ],
+      "hiresFilename": "grove-atlantic_heart-of-a-dog.jpg",
+      "thumbFilename": "grove-atlantic_heart-of-a-dog.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "2272fba4",
+      "title": "Ruby Falls",
+      "publisher": "Grove Atlantic",
+      "genres": [
+        "Literary & Historical Fiction"
+      ],
+      "hiresFilename": "grove-atlantic_ruby-falls.jpg",
+      "thumbFilename": "grove-atlantic_ruby-falls.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "53983001",
+      "title": "An Expert Witness",
+      "publisher": "Grove Atlantic",
+      "genres": [
+        "Literary & Historical Fiction"
+      ],
+      "hiresFilename": "grove-atlantic_an-expert-witness.jpg",
+      "thumbFilename": "grove-atlantic_an-expert-witness.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "0cf2b551",
+      "title": "One Aladdin Two Lamps",
+      "publisher": "Grove Atlantic",
+      "genres": [
+        "Literary & Historical Fiction"
+      ],
+      "hiresFilename": "grove-atlantic_one-aladdin-two-lamps.jpg",
+      "thumbFilename": "grove-atlantic_one-aladdin-two-lamps.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "42641665",
+      "title": "If Russia Wins",
+      "publisher": "Grove Atlantic",
+      "genres": [
+        "Literary & Historical Fiction"
+      ],
+      "hiresFilename": "grove-atlantic_if-russia-wins.jpg",
+      "thumbFilename": "grove-atlantic_if-russia-wins.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "f8ce2250",
+      "title": "The Winter Warriors",
+      "publisher": "Grove Atlantic",
+      "genres": [
+        "Literary & Historical Fiction"
+      ],
+      "hiresFilename": "grove-atlantic_the-winter-warriors.jpg",
+      "thumbFilename": "grove-atlantic_the-winter-warriors.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "b2e69f10",
+      "title": "Other",
+      "publisher": "Grove Atlantic",
+      "genres": [
+        "Literary & Historical Fiction"
+      ],
+      "hiresFilename": "grove-atlantic_other.jpg",
+      "thumbFilename": "grove-atlantic_other.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "707e6474",
+      "title": "The Family Plot",
+      "publisher": "Grove Atlantic",
+      "genres": [
+        "Literary & Historical Fiction"
+      ],
+      "hiresFilename": "grove-atlantic_the-family-plot.jpg",
+      "thumbFilename": "grove-atlantic_the-family-plot.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "0624389c",
+      "title": "Parishioner",
+      "publisher": "Grove Atlantic",
+      "genres": [
+        "Literary & Historical Fiction"
+      ],
+      "hiresFilename": "grove-atlantic_parishioner.jpg",
+      "thumbFilename": "grove-atlantic_parishioner.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "eedccd08",
+      "title": "The Operator",
+      "publisher": "Grove Atlantic",
+      "genres": [
+        "Literary & Historical Fiction"
+      ],
+      "hiresFilename": "grove-atlantic_the-operator.jpg",
+      "thumbFilename": "grove-atlantic_the-operator.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "30b7c83a",
+      "title": "MAMista",
+      "publisher": "Grove Atlantic",
+      "genres": [
+        "Literary & Historical Fiction"
+      ],
+      "hiresFilename": "grove-atlantic_mamista.jpg",
+      "thumbFilename": "grove-atlantic_mamista.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "e6ac1bd8",
+      "title": "Lincoln Alone",
+      "publisher": "Grove Atlantic",
+      "genres": [
+        "Literary & Historical Fiction"
+      ],
+      "hiresFilename": "grove-atlantic_lincoln-alone.jpg",
+      "thumbFilename": "grove-atlantic_lincoln-alone.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "d0f594b6",
+      "title": "Blitzkrieg",
+      "publisher": "Grove Atlantic",
+      "genres": [
+        "Literary & Historical Fiction"
+      ],
+      "hiresFilename": "grove-atlantic_blitzkrieg.jpg",
+      "thumbFilename": "grove-atlantic_blitzkrieg.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "f82f94e3",
+      "title": "Fighter",
+      "publisher": "Grove Atlantic",
+      "genres": [
+        "Literary & Historical Fiction"
+      ],
+      "hiresFilename": "grove-atlantic_fighter.jpg",
+      "thumbFilename": "grove-atlantic_fighter.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "0fc5f3b9",
+      "title": "Animals of the French Species",
+      "publisher": "Grove Atlantic",
+      "genres": [
+        "Literary & Historical Fiction"
+      ],
+      "hiresFilename": "grove-atlantic_animals-of-the-french-species.jpg",
+      "thumbFilename": "grove-atlantic_animals-of-the-french-species.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "a67bc922",
+      "title": "Snowlines",
+      "publisher": "Grove Atlantic",
+      "genres": [
+        "Literary & Historical Fiction"
+      ],
+      "hiresFilename": "grove-atlantic_snowlines.jpg",
+      "thumbFilename": "grove-atlantic_snowlines.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "c50c15f6",
+      "title": "Esther, the Butcher",
+      "publisher": "Grove Atlantic",
+      "genres": [
+        "Literary & Historical Fiction"
+      ],
+      "hiresFilename": "grove-atlantic_esther-the-butcher.jpg",
+      "thumbFilename": "grove-atlantic_esther-the-butcher.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "2a7ebdc9",
+      "title": "The Mercy Step",
+      "publisher": "Grove Atlantic",
+      "genres": [
+        "Literary & Historical Fiction"
+      ],
+      "hiresFilename": "grove-atlantic_the-mercy-step.jpg",
+      "thumbFilename": "grove-atlantic_the-mercy-step.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "3fe5b327",
+      "title": "The Beautiful Burn",
+      "publisher": "Grove Atlantic",
+      "genres": [
+        "Literary & Historical Fiction"
+      ],
+      "hiresFilename": "grove-atlantic_the-beautiful-burn.jpg",
+      "thumbFilename": "grove-atlantic_the-beautiful-burn.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "5a54fe43",
+      "title": "Hicksters",
+      "publisher": "Grove Atlantic",
+      "genres": [
+        "Literary & Historical Fiction"
+      ],
+      "hiresFilename": "grove-atlantic_hicksters.jpg",
+      "thumbFilename": "grove-atlantic_hicksters.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "88036a28",
+      "title": "Alvesdon",
+      "publisher": "Grove Atlantic",
+      "genres": [
+        "Literary & Historical Fiction"
+      ],
+      "hiresFilename": "grove-atlantic_alvesdon.jpg",
+      "thumbFilename": "grove-atlantic_alvesdon.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "de815ae6",
+      "title": "Scorpio Rising",
+      "publisher": "Grove Atlantic",
+      "genres": [
+        "Literary & Historical Fiction"
+      ],
+      "hiresFilename": "grove-atlantic_scorpio-rising.jpg",
+      "thumbFilename": "grove-atlantic_scorpio-rising.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "91747e41",
+      "title": "This Is My Idea of Fun",
+      "publisher": "Grove Atlantic",
+      "genres": [
+        "Literary & Historical Fiction"
+      ],
+      "hiresFilename": "grove-atlantic_this-is-my-idea-of-fun.jpg",
+      "thumbFilename": "grove-atlantic_this-is-my-idea-of-fun.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "0e9018b4",
+      "title": "Frisk",
+      "publisher": "Grove Atlantic",
+      "genres": [
+        "Literary & Historical Fiction"
+      ],
+      "hiresFilename": "grove-atlantic_frisk.jpg",
+      "thumbFilename": "grove-atlantic_frisk.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "deaa55ad",
+      "title": "Wish You Were Here",
+      "publisher": "Grove Atlantic",
+      "genres": [
+        "Literary & Historical Fiction"
+      ],
+      "hiresFilename": "grove-atlantic_wish-you-were-here.jpg",
+      "thumbFilename": "grove-atlantic_wish-you-were-here.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "cbf05794",
+      "title": "Showstopper",
+      "publisher": "Grove Atlantic",
+      "genres": [
+        "Literary & Historical Fiction"
+      ],
+      "hiresFilename": "grove-atlantic_showstopper.jpg",
+      "thumbFilename": "grove-atlantic_showstopper.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "a0bf5f58",
+      "title": "The Last Iceberg Tasting Menu",
+      "publisher": "Grove Atlantic",
+      "genres": [
+        "Literary & Historical Fiction"
+      ],
+      "hiresFilename": "grove-atlantic_the-last-iceberg-tasting-menu.jpg",
+      "thumbFilename": "grove-atlantic_the-last-iceberg-tasting-menu.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "9c1c5e52",
+      "title": "Hills of Light",
+      "publisher": "Grove Atlantic",
+      "genres": [
+        "Literary & Historical Fiction"
+      ],
+      "hiresFilename": "grove-atlantic_hills-of-light.jpg",
+      "thumbFilename": "grove-atlantic_hills-of-light.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "5f0a5549",
+      "title": "Don’t Write About Me",
+      "publisher": "Grove Atlantic",
+      "genres": [
+        "Literary & Historical Fiction"
+      ],
+      "hiresFilename": "grove-atlantic_dont-write-about-me.jpg",
+      "thumbFilename": "grove-atlantic_dont-write-about-me.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "f55bdc81",
+      "title": "Ravishing",
+      "publisher": "Grove Atlantic",
+      "genres": [
+        "Literary & Historical Fiction"
+      ],
+      "hiresFilename": "grove-atlantic_ravishing.jpg",
+      "thumbFilename": "grove-atlantic_ravishing.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "d5f13038",
+      "title": "Come In With The Dutchman",
+      "publisher": "Grove Atlantic",
+      "genres": [
+        "Literary & Historical Fiction"
+      ],
+      "hiresFilename": "grove-atlantic_come-in-with-the-dutchman.jpg",
+      "thumbFilename": "grove-atlantic_come-in-with-the-dutchman.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "08b8ba27",
@@ -48,7 +588,7 @@
       "hiresFilename": "new-directions_cold-mountain-zen.jpg",
       "thumbFilename": "new-directions_cold-mountain-zen.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "afb3c991",
@@ -60,7 +600,7 @@
       "hiresFilename": "new-directions_dooneen.jpg",
       "thumbFilename": "new-directions_dooneen.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "b8d82c03",
@@ -72,7 +612,7 @@
       "hiresFilename": "new-directions_good-bye.jpg",
       "thumbFilename": "new-directions_good-bye.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "4dfa679f",
@@ -84,7 +624,7 @@
       "hiresFilename": "new-directions_equinox.jpg",
       "thumbFilename": "new-directions_equinox.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "079ed715",
@@ -96,7 +636,7 @@
       "hiresFilename": "new-directions_the-arrivants.jpg",
       "thumbFilename": "new-directions_the-arrivants.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "3c61dbe5",
@@ -108,7 +648,7 @@
       "hiresFilename": "new-directions_fortress-besieged.jpg",
       "thumbFilename": "new-directions_fortress-besieged.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "f9f9020d",
@@ -120,7 +660,7 @@
       "hiresFilename": "new-directions_hafni-says.jpg",
       "thumbFilename": "new-directions_hafni-says.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "3c6c035a",
@@ -132,7 +672,7 @@
       "hiresFilename": "new-directions_london.jpg",
       "thumbFilename": "new-directions_london.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "678dc0d2",
@@ -144,7 +684,7 @@
       "hiresFilename": "new-directions_the-complete-stories.jpg",
       "thumbFilename": "new-directions_the-complete-stories.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "6161aca3",
@@ -156,7 +696,7 @@
       "hiresFilename": "new-directions_conversation-in-the-mountains.jpg",
       "thumbFilename": "new-directions_conversation-in-the-mountains.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "b3d559cf",
@@ -168,7 +708,7 @@
       "hiresFilename": "new-directions_baron-wenckheims-homecoming.jpg",
       "thumbFilename": "new-directions_baron-wenckheims-homecoming.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "a4309762",
@@ -180,7 +720,7 @@
       "hiresFilename": "new-directions_journey-to-the-end-of-the-night.jpg",
       "thumbFilename": "new-directions_journey-to-the-end-of-the-night.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "fd087c4a",
@@ -192,7 +732,7 @@
       "hiresFilename": "new-directions_some-trick.jpg",
       "thumbFilename": "new-directions_some-trick.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "d6db15c6",
@@ -204,7 +744,7 @@
       "hiresFilename": "new-directions_star.jpg",
       "thumbFilename": "new-directions_star.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "36de2919",
@@ -216,7 +756,7 @@
       "hiresFilename": "new-directions_be-with.jpg",
       "thumbFilename": "new-directions_be-with.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "678dc0d2",
@@ -228,7 +768,7 @@
       "hiresFilename": "new-directions_the-complete-stories.jpg",
       "thumbFilename": "new-directions_the-complete-stories.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "6eb84d8a",
@@ -240,7 +780,7 @@
       "hiresFilename": "new-directions_the-beekeeper.jpg",
       "thumbFilename": "new-directions_the-beekeeper.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "9ed1b492",
@@ -252,7 +792,7 @@
       "hiresFilename": "new-directions_the-world-goes-on.jpg",
       "thumbFilename": "new-directions_the-world-goes-on.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "2caa9d57",
@@ -264,7 +804,7 @@
       "hiresFilename": "new-directions_investigations-of-a-dog-other-creatures.jpg",
       "thumbFilename": "new-directions_investigations-of-a-dog-other-creatures.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "206fe419",
@@ -276,7 +816,7 @@
       "hiresFilename": "new-directions_nineteen-ways-of-looking-at-wang-wei.jpg",
       "thumbFilename": "new-directions_nineteen-ways-of-looking-at-wang-wei.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "35800baf",
@@ -288,7 +828,7 @@
       "hiresFilename": "new-directions_french-love-poems.jpg",
       "thumbFilename": "new-directions_french-love-poems.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "2b927252",
@@ -300,7 +840,7 @@
       "hiresFilename": "new-directions_the-last-samurai.jpg",
       "thumbFilename": "new-directions_the-last-samurai.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "16497f48",
@@ -312,7 +852,7 @@
       "hiresFilename": "new-directions_counternarratives.jpg",
       "thumbFilename": "new-directions_counternarratives.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "8911bbec",
@@ -324,7 +864,7 @@
       "hiresFilename": "new-directions_beauty-is-a-wound.jpg",
       "thumbFilename": "new-directions_beauty-is-a-wound.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "679ce0b4",
@@ -336,7 +876,7 @@
       "hiresFilename": "new-directions_the-musical-brain.jpg",
       "thumbFilename": "new-directions_the-musical-brain.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "fd204aa5",
@@ -348,7 +888,7 @@
       "hiresFilename": "new-directions_memento-mori.jpg",
       "thumbFilename": "new-directions_memento-mori.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "0d8d27bf",
@@ -360,7 +900,7 @@
       "hiresFilename": "new-directions_the-guest-cat.jpg",
       "thumbFilename": "new-directions_the-guest-cat.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "a4bec4c4",
@@ -372,7 +912,7 @@
       "hiresFilename": "new-directions_nausea.jpg",
       "thumbFilename": "new-directions_nausea.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "b57acf8d",
@@ -384,7 +924,7 @@
       "hiresFilename": "new-directions_exercises-in-style-65th-anniversary-edition.jpg",
       "thumbFilename": "new-directions_exercises-in-style-65th-anniversary-edition.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "a2ca483f",
@@ -396,7 +936,7 @@
       "hiresFilename": "new-directions_visitation.jpg",
       "thumbFilename": "new-directions_visitation.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "e94b358e",
@@ -408,7 +948,7 @@
       "hiresFilename": "new-directions_the-colossus-of-maroussi.jpg",
       "thumbFilename": "new-directions_the-colossus-of-maroussi.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "f7312525",
@@ -420,7 +960,7 @@
       "hiresFilename": "new-directions_miss-lonelyhearts-the-day-of-the-locust.jpg",
       "thumbFilename": "new-directions_miss-lonelyhearts-the-day-of-the-locust.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "d09b6479",
@@ -432,7 +972,7 @@
       "hiresFilename": "new-directions_love-poems.jpg",
       "thumbFilename": "new-directions_love-poems.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "f90e55e9",
@@ -444,7 +984,7 @@
       "hiresFilename": "new-directions_nightwood.jpg",
       "thumbFilename": "new-directions_nightwood.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "a81cfaac",
@@ -456,7 +996,7 @@
       "hiresFilename": "new-directions_new-seeds-of-contemplation.jpg",
       "thumbFilename": "new-directions_new-seeds-of-contemplation.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "62390554",
@@ -468,7 +1008,7 @@
       "hiresFilename": "new-directions_i-served-the-king-of-england.jpg",
       "thumbFilename": "new-directions_i-served-the-king-of-england.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "469d6090",
@@ -480,7 +1020,7 @@
       "hiresFilename": "new-directions_a-streetcar-named-desire.jpg",
       "thumbFilename": "new-directions_a-streetcar-named-desire.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "1cc8f1c0",
@@ -492,7 +1032,7 @@
       "hiresFilename": "new-directions_cat-on-a-hot-tin-roof.jpg",
       "thumbFilename": "new-directions_cat-on-a-hot-tin-roof.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "9ea3ff2c",
@@ -504,7 +1044,7 @@
       "hiresFilename": "new-directions_residence-on-earth.jpg",
       "thumbFilename": "new-directions_residence-on-earth.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "8070f0b2",
@@ -516,7 +1056,7 @@
       "hiresFilename": "new-directions_amerika.jpg",
       "thumbFilename": "new-directions_amerika.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "c6e8a2af",
@@ -528,7 +1068,7 @@
       "hiresFilename": "new-directions_a-coney-island-of-the-mind-special-edition.jpg",
       "thumbFilename": "new-directions_a-coney-island-of-the-mind-special-edition.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "65387c10",
@@ -540,7 +1080,7 @@
       "hiresFilename": "new-directions_the-glass-menagerie.jpg",
       "thumbFilename": "new-directions_the-glass-menagerie.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "beab6e9f",
@@ -552,7 +1092,7 @@
       "hiresFilename": "new-directions_glass-irony-and-god.jpg",
       "thumbFilename": "new-directions_glass-irony-and-god.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "a660023a",
@@ -564,7 +1104,7 @@
       "hiresFilename": "new-directions_paterson.jpg",
       "thumbFilename": "new-directions_paterson.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "1637e2c3",
@@ -576,7 +1116,7 @@
       "hiresFilename": "new-directions_maldoror.jpg",
       "thumbFilename": "new-directions_maldoror.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "52181822",
@@ -588,7 +1128,7 @@
       "hiresFilename": "new-directions_nikolai-gogol.jpg",
       "thumbFilename": "new-directions_nikolai-gogol.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "309db2aa",
@@ -600,7 +1140,7 @@
       "hiresFilename": "new-directions_siddhartha.jpg",
       "thumbFilename": "new-directions_siddhartha.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "64b1b609",
@@ -612,7 +1152,7 @@
       "hiresFilename": "new-directions_security-questions.jpg",
       "thumbFilename": "new-directions_security-questions.webp",
       "dateDiscovered": "2026-07-19",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "fcbef21b",
@@ -624,7 +1164,7 @@
       "hiresFilename": "new-directions_majestic-speedlube.jpg",
       "thumbFilename": "new-directions_majestic-speedlube.webp",
       "dateDiscovered": "2026-07-19",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "d5a794b4",
@@ -636,7 +1176,7 @@
       "hiresFilename": "new-directions_after-me.jpg",
       "thumbFilename": "new-directions_after-me.webp",
       "dateDiscovered": "2026-08-09",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "9da907e8",
@@ -648,7 +1188,7 @@
       "hiresFilename": "new-directions_prisoner-of-urga.jpg",
       "thumbFilename": "new-directions_prisoner-of-urga.webp",
       "dateDiscovered": "2026-09-20",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "a2cce980",
@@ -660,7 +1200,7 @@
       "hiresFilename": "new-directions_ecopoems-storm-some-fringe-benefits.jpg",
       "thumbFilename": "new-directions_ecopoems-storm-some-fringe-benefits.webp",
       "dateDiscovered": "2026-09-27",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "87ac7066",
@@ -672,7 +1212,7 @@
       "hiresFilename": "new-directions_plains-of-promise.jpg",
       "thumbFilename": "new-directions_plains-of-promise.webp",
       "dateDiscovered": "2026-11-08",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "393b84a0",
@@ -684,19 +1224,7 @@
       "hiresFilename": "new-directions_the-falls.jpg",
       "thumbFilename": "new-directions_the-falls.webp",
       "dateDiscovered": "2026-11-08",
-      "lastSeen": "2026-11-08"
-    },
-    {
-      "id": "db45dead",
-      "title": "Sun & Steel",
-      "publisher": "New Directions",
-      "genres": [
-        "Translation, Poetry & Short Stories"
-      ],
-      "hiresFilename": "new-directions_sun-steel.jpg",
-      "thumbFilename": "new-directions_sun-steel.webp",
-      "dateDiscovered": "2026-11-08",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "13afa5a0",
@@ -708,7 +1236,751 @@
       "hiresFilename": "new-directions_the-horse-headed-forest.jpg",
       "thumbFilename": "new-directions_the-horse-headed-forest.webp",
       "dateDiscovered": "2026-11-08",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "7fe52050",
+      "title": "On the Calculation of Volume (Book V)",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_on-the-calculation-of-volume-book-v.jpg",
+      "thumbFilename": "new-directions_on-the-calculation-of-volume-book-v.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "9263e421",
+      "title": "The Wax Child",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_the-wax-child.jpg",
+      "thumbFilename": "new-directions_the-wax-child.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "0b1a47f6",
+      "title": "Celeste, Daughter of the Earth and Other Early Poems",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_celeste-daughter-of-the-earth-and-other-early-poems.jpg",
+      "thumbFilename": "new-directions_celeste-daughter-of-the-earth-and-other-early-poems.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "b844c4d8",
+      "title": "Beware the Man Whose Handwriting Sways Like a Reed in the Wind",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_beware-the-man-whose-handwriting-sways-like-a-reed-in-the-wind.jpg",
+      "thumbFilename": "new-directions_beware-the-man-whose-handwriting-sways-like-a-reed-in-the-wind.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "c8f673f5",
+      "title": "The Phoenix",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_the-phoenix.jpg",
+      "thumbFilename": "new-directions_the-phoenix.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "dca5aad5",
+      "title": "Platonic Love",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_platonic-love.jpg",
+      "thumbFilename": "new-directions_platonic-love.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "2e73f4f3",
+      "title": "Dune Lines",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_dune-lines.jpg",
+      "thumbFilename": "new-directions_dune-lines.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "82187ac5",
+      "title": "Cuckold",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_cuckold.jpg",
+      "thumbFilename": "new-directions_cuckold.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "4d56f2cc",
+      "title": "Crossings",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_crossings.jpg",
+      "thumbFilename": "new-directions_crossings.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "9d4e4ea9",
+      "title": "Kind Valentine",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_kind-valentine.jpg",
+      "thumbFilename": "new-directions_kind-valentine.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "27b3adbb",
+      "title": "New Poems for Museums",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_new-poems-for-museums.jpg",
+      "thumbFilename": "new-directions_new-poems-for-museums.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "3b20d8de",
+      "title": "Clairvoyant: Selected Crônicas",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_clairvoyant-selected-crnicas.jpg",
+      "thumbFilename": "new-directions_clairvoyant-selected-crnicas.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "643e77f9",
+      "title": "On the Calculation of Volume (Book VI)",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_on-the-calculation-of-volume-book-vi.jpg",
+      "thumbFilename": "new-directions_on-the-calculation-of-volume-book-vi.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "ec29ee7c",
+      "title": "Screeds: An American Trilogy",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_screeds-an-american-trilogy.jpg",
+      "thumbFilename": "new-directions_screeds-an-american-trilogy.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "8d57f073",
+      "title": "Sun and Steel",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_sun-and-steel.jpg",
+      "thumbFilename": "new-directions_sun-and-steel.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "9ceb1852",
+      "title": "Labyrinths: Selected Stories & Other Writings",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_labyrinths-selected-stories-other-writings.jpg",
+      "thumbFilename": "new-directions_labyrinths-selected-stories-other-writings.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "f112dc58",
+      "title": "Covert Joy: Selected Stories",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_covert-joy-selected-stories.jpg",
+      "thumbFilename": "new-directions_covert-joy-selected-stories.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "71521564",
+      "title": "Behind the Gate",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_behind-the-gate.jpg",
+      "thumbFilename": "new-directions_behind-the-gate.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "5f516a9a",
+      "title": "Blue like My Beloved",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_blue-like-my-beloved.jpg",
+      "thumbFilename": "new-directions_blue-like-my-beloved.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "bd2eeec1",
+      "title": "Perfecting the Shot",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_perfecting-the-shot.jpg",
+      "thumbFilename": "new-directions_perfecting-the-shot.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "80daf382",
+      "title": "Garden",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_garden.jpg",
+      "thumbFilename": "new-directions_garden.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "66391e14",
+      "title": "The Narrow Road of Oku",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_the-narrow-road-of-oku.jpg",
+      "thumbFilename": "new-directions_the-narrow-road-of-oku.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "b11cd5cb",
+      "title": "Five",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_five.jpg",
+      "thumbFilename": "new-directions_five.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "6bad7872",
+      "title": "Twenty Minutes of Silence",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_twenty-minutes-of-silence.jpg",
+      "thumbFilename": "new-directions_twenty-minutes-of-silence.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "04b89833",
+      "title": "The Fifth Year",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_the-fifth-year.jpg",
+      "thumbFilename": "new-directions_the-fifth-year.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "776aa4f9",
+      "title": "Selected Poems",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_selected-poems.jpg",
+      "thumbFilename": "new-directions_selected-poems.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "5e170e3d",
+      "title": "Woolgathering",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_woolgathering.jpg",
+      "thumbFilename": "new-directions_woolgathering.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "2df6befb",
+      "title": "Under Milk Wood",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_under-milk-wood.jpg",
+      "thumbFilename": "new-directions_under-milk-wood.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "64db313f",
+      "title": "The Factory",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_the-factory.jpg",
+      "thumbFilename": "new-directions_the-factory.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "4cd82aeb",
+      "title": "Sweet Days of Discipline",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_sweet-days-of-discipline.jpg",
+      "thumbFilename": "new-directions_sweet-days-of-discipline.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "d579ede1",
+      "title": "Malina",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_malina.jpg",
+      "thumbFilename": "new-directions_malina.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "e55540e3",
+      "title": "The Dry Heart",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_the-dry-heart.jpg",
+      "thumbFilename": "new-directions_the-dry-heart.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "ff0026d6",
+      "title": "EEG",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_eeg.jpg",
+      "thumbFilename": "new-directions_eeg.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "a2926050",
+      "title": "The Houseguest",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_the-houseguest.jpg",
+      "thumbFilename": "new-directions_the-houseguest.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "fe66530f",
+      "title": "On Haiku",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_on-haiku.jpg",
+      "thumbFilename": "new-directions_on-haiku.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "d06aa8bd",
+      "title": "The Doctor Stories",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_the-doctor-stories.jpg",
+      "thumbFilename": "new-directions_the-doctor-stories.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "6551b458",
+      "title": "The Emissary",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_the-emissary.jpg",
+      "thumbFilename": "new-directions_the-emissary.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "82c4771a",
+      "title": "Cat Poems",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_cat-poems.jpg",
+      "thumbFilename": "new-directions_cat-poems.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "89eb6f3a",
+      "title": "Go, Went, Gone by Jenny Erpenbeck | New Directions",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_go-went-gone-by-jenny-erpenbeck-new-directions.jpg",
+      "thumbFilename": "new-directions_go-went-gone-by-jenny-erpenbeck-new-directions.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "b7ec5b78",
+      "title": "The Book of Disquiet: The Complete Edition",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_the-book-of-disquiet-the-complete-edition.jpg",
+      "thumbFilename": "new-directions_the-book-of-disquiet-the-complete-edition.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "399dee45",
+      "title": "I Am the Brother of XX",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_i-am-the-brother-of-xx.jpg",
+      "thumbFilename": "new-directions_i-am-the-brother-of-xx.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "356411af",
+      "title": "Memoirs of a Polar Bear",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_memoirs-of-a-polar-bear.jpg",
+      "thumbFilename": "new-directions_memoirs-of-a-polar-bear.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "9dafc3db",
+      "title": "The Rings of Saturn",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_the-rings-of-saturn.jpg",
+      "thumbFilename": "new-directions_the-rings-of-saturn.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "5acfc343",
+      "title": "The Emigrants",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_the-emigrants.jpg",
+      "thumbFilename": "new-directions_the-emigrants.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "1f5d3ccc",
+      "title": "Envelope Poems",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_envelope-poems.jpg",
+      "thumbFilename": "new-directions_envelope-poems.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "b005c267",
+      "title": "Oreo",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_oreo.jpg",
+      "thumbFilename": "new-directions_oreo.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "98cc30fe",
+      "title": "The Gorgeous Nothings",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_the-gorgeous-nothings.jpg",
+      "thumbFilename": "new-directions_the-gorgeous-nothings.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "489dc351",
+      "title": "Água Viva",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_gua-viva.jpg",
+      "thumbFilename": "new-directions_gua-viva.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "432ee6d8",
+      "title": "The Walk",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_the-walk.jpg",
+      "thumbFilename": "new-directions_the-walk.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "85e786ac",
+      "title": "Satantango",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_satantango.jpg",
+      "thumbFilename": "new-directions_satantango.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "acecbac2",
+      "title": "Spring and All",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_spring-and-all.jpg",
+      "thumbFilename": "new-directions_spring-and-all.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "b6022997",
+      "title": "On Booze",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_on-booze.jpg",
+      "thumbFilename": "new-directions_on-booze.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "0fc9b924",
+      "title": "Nox",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_nox.jpg",
+      "thumbFilename": "new-directions_nox.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "279556c0",
+      "title": "Ghosts",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_ghosts.jpg",
+      "thumbFilename": "new-directions_ghosts.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "e0bc4fdf",
+      "title": "The Berlin Stories",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_the-berlin-stories.jpg",
+      "thumbFilename": "new-directions_the-berlin-stories.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "9afbfac1",
+      "title": "The Great Enigma",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_the-great-enigma.jpg",
+      "thumbFilename": "new-directions_the-great-enigma.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "83f0e333",
+      "title": "Labyrinths",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_labyrinths.jpg",
+      "thumbFilename": "new-directions_labyrinths.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "4d9c572f",
+      "title": "An Elemental Thing",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_an-elemental-thing.jpg",
+      "thumbFilename": "new-directions_an-elemental-thing.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "b6e68f9d",
+      "title": "Midwinter Day",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_midwinter-day.jpg",
+      "thumbFilename": "new-directions_midwinter-day.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "afe4aeba",
+      "title": "The Cantos Of Ezra Pound",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_the-cantos-of-ezra-pound.jpg",
+      "thumbFilename": "new-directions_the-cantos-of-ezra-pound.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "9745828f",
+      "title": "No Longer Human",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_no-longer-human.jpg",
+      "thumbFilename": "new-directions_no-longer-human.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
+    },
+    {
+      "id": "cbe1099a",
+      "title": "The Setting Sun",
+      "publisher": "New Directions",
+      "genres": [
+        "Translation, Poetry & Short Stories"
+      ],
+      "hiresFilename": "new-directions_the-setting-sun.jpg",
+      "thumbFilename": "new-directions_the-setting-sun.webp",
+      "dateDiscovered": "2026-11-15",
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "466bf1b1",
@@ -720,7 +1992,7 @@
       "hiresFilename": "transit-books_new-and-forthcoming.jpg",
       "thumbFilename": "transit-books_new-and-forthcoming.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "466bf1b1",
@@ -732,7 +2004,7 @@
       "hiresFilename": "transit-books_new-and-forthcoming.jpg",
       "thumbFilename": "transit-books_new-and-forthcoming.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "466bf1b1",
@@ -744,7 +2016,7 @@
       "hiresFilename": "transit-books_new-and-forthcoming.jpg",
       "thumbFilename": "transit-books_new-and-forthcoming.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "466bf1b1",
@@ -756,7 +2028,7 @@
       "hiresFilename": "transit-books_new-and-forthcoming.jpg",
       "thumbFilename": "transit-books_new-and-forthcoming.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "466bf1b1",
@@ -768,7 +2040,7 @@
       "hiresFilename": "transit-books_new-and-forthcoming.jpg",
       "thumbFilename": "transit-books_new-and-forthcoming.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "97beb77f",
@@ -780,7 +2052,7 @@
       "hiresFilename": "transit-books_march-2027.jpg",
       "thumbFilename": "transit-books_march-2027.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "ad81194b",
@@ -792,7 +2064,7 @@
       "hiresFilename": "transit-books_january-2027.jpg",
       "thumbFilename": "transit-books_january-2027.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "7f39eb88",
@@ -804,7 +2076,7 @@
       "hiresFilename": "transit-books_october-2026.jpg",
       "thumbFilename": "transit-books_october-2026.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "7f39eb88",
@@ -816,7 +2088,7 @@
       "hiresFilename": "transit-books_october-2026.jpg",
       "thumbFilename": "transit-books_october-2026.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "e52327c6",
@@ -828,7 +2100,7 @@
       "hiresFilename": "transit-books_september-2026.jpg",
       "thumbFilename": "transit-books_september-2026.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "e52327c6",
@@ -840,7 +2112,7 @@
       "hiresFilename": "transit-books_september-2026.jpg",
       "thumbFilename": "transit-books_september-2026.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "42efa940",
@@ -852,7 +2124,7 @@
       "hiresFilename": "transit-books_august-2026.jpg",
       "thumbFilename": "transit-books_august-2026.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "7826cb09",
@@ -864,7 +2136,7 @@
       "hiresFilename": "transit-books_img-srchttpsimagessquarespace-cdncomcontentv155e1f8f0e4b02b09d51bf3bf17244340461.jpg",
       "thumbFilename": "transit-books_img-srchttpsimagessquarespace-cdncomcontentv155e1f8f0e4b02b09d51bf3bf17244340461.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "0b037990",
@@ -876,7 +2148,7 @@
       "hiresFilename": "transit-books_img-srchttpsimagessquarespace-cdncomcontentv155e1f8f0e4b02b09d51bf3bf16306037985.jpg",
       "thumbFilename": "transit-books_img-srchttpsimagessquarespace-cdncomcontentv155e1f8f0e4b02b09d51bf3bf16306037985.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "6794efa5",
@@ -888,7 +2160,7 @@
       "hiresFilename": "transit-books_img-srchttpsimagessquarespace-cdncomcontentv155e1f8f0e4b02b09d51bf3bf17757953789.jpg",
       "thumbFilename": "transit-books_img-srchttpsimagessquarespace-cdncomcontentv155e1f8f0e4b02b09d51bf3bf17757953789.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "c635e694",
@@ -900,7 +2172,7 @@
       "hiresFilename": "transit-books_img-srchttpsimagessquarespace-cdncomcontentv155e1f8f0e4b02b09d51bf3bf17757953205.jpg",
       "thumbFilename": "transit-books_img-srchttpsimagessquarespace-cdncomcontentv155e1f8f0e4b02b09d51bf3bf17757953205.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "f9656cdd",
@@ -912,7 +2184,7 @@
       "hiresFilename": "transit-books_animalstories.jpg",
       "thumbFilename": "transit-books_animalstories.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "64e9aa92",
@@ -924,7 +2196,7 @@
       "hiresFilename": "transit-books_9798893389012fcjpg.jpg",
       "thumbFilename": "transit-books_9798893389012fcjpg.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "828133c1",
@@ -936,7 +2208,7 @@
       "hiresFilename": "transit-books_9798893380170fcjpg.jpg",
       "thumbFilename": "transit-books_9798893380170fcjpg.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "0040dafa",
@@ -948,7 +2220,7 @@
       "hiresFilename": "transit-books_img-srchttpsimagessquarespace-cdncomcontentv155e1f8f0e4b02b09d51bf3bf16968256832.jpg",
       "thumbFilename": "transit-books_img-srchttpsimagessquarespace-cdncomcontentv155e1f8f0e4b02b09d51bf3bf16968256832.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "3b92626b",
@@ -960,7 +2232,7 @@
       "hiresFilename": "transit-books_img-srchttpsimagessquarespace-cdncomcontentv155e1f8f0e4b02b09d51bf3bf16966118209.jpg",
       "thumbFilename": "transit-books_img-srchttpsimagessquarespace-cdncomcontentv155e1f8f0e4b02b09d51bf3bf16966118209.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "034d4f0e",
@@ -972,7 +2244,7 @@
       "hiresFilename": "transit-books_img-srchttpsimagessquarespace-cdncomcontentv155e1f8f0e4b02b09d51bf3bf16627413646.jpg",
       "thumbFilename": "transit-books_img-srchttpsimagessquarespace-cdncomcontentv155e1f8f0e4b02b09d51bf3bf16627413646.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "a69cf4e6",
@@ -984,7 +2256,7 @@
       "hiresFilename": "transit-books_img-srchttpsimagessquarespace-cdncomcontentv155e1f8f0e4b02b09d51bf3bf16366578250.jpg",
       "thumbFilename": "transit-books_img-srchttpsimagessquarespace-cdncomcontentv155e1f8f0e4b02b09d51bf3bf16366578250.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "4c1a62a3",
@@ -996,7 +2268,7 @@
       "hiresFilename": "transit-books_img-srchttpsimagessquarespace-cdncomcontentv155e1f8f0e4b02b09d51bf3bf17066463430.jpg",
       "thumbFilename": "transit-books_img-srchttpsimagessquarespace-cdncomcontentv155e1f8f0e4b02b09d51bf3bf17066463430.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "cc714552",
@@ -1008,7 +2280,7 @@
       "hiresFilename": "transit-books_img-srchttpsimagessquarespace-cdncomcontentv155e1f8f0e4b02b09d51bf3bf17066468927.jpg",
       "thumbFilename": "transit-books_img-srchttpsimagessquarespace-cdncomcontentv155e1f8f0e4b02b09d51bf3bf17066468927.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "e1aa6452",
@@ -1020,7 +2292,7 @@
       "hiresFilename": "transit-books_february-2027.jpg",
       "thumbFilename": "transit-books_february-2027.webp",
       "dateDiscovered": "2026-08-16",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "ff2335df",
@@ -1032,19 +2304,7 @@
       "hiresFilename": "transit-books_april-2027.jpg",
       "thumbFilename": "transit-books_april-2027.webp",
       "dateDiscovered": "2026-11-01",
-      "lastSeen": "2026-11-08"
-    },
-    {
-      "id": "b5abbabb",
-      "title": "May 2027",
-      "publisher": "Transit Books",
-      "genres": [
-        "Translation, Poetry & Short Stories"
-      ],
-      "hiresFilename": "transit-books_may-2027.jpg",
-      "thumbFilename": "transit-books_may-2027.webp",
-      "dateDiscovered": "2026-11-08",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "844e1e8f",
@@ -1056,7 +2316,7 @@
       "hiresFilename": "unnamed-press_stories-like-illnesses.jpg",
       "thumbFilename": "unnamed-press_stories-like-illnesses.webp",
       "dateDiscovered": "2026-07-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "c4bfeb86",
@@ -1068,7 +2328,7 @@
       "hiresFilename": "unnamed-press_all-good-men.jpg",
       "thumbFilename": "unnamed-press_all-good-men.webp",
       "dateDiscovered": "2026-10-18",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "77449a3a",
@@ -1080,7 +2340,7 @@
       "hiresFilename": "unnamed-press_parnassus-on-wheels.jpg",
       "thumbFilename": "unnamed-press_parnassus-on-wheels.webp",
       "dateDiscovered": "2026-11-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "77b98c17",
@@ -1092,7 +2352,7 @@
       "hiresFilename": "unnamed-press_weak-in-comparison-to-dreams.jpg",
       "thumbFilename": "unnamed-press_weak-in-comparison-to-dreams.webp",
       "dateDiscovered": "2026-11-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "d3391854",
@@ -1104,7 +2364,7 @@
       "hiresFilename": "unnamed-press_henry-henry-paperback.jpg",
       "thumbFilename": "unnamed-press_henry-henry-paperback.webp",
       "dateDiscovered": "2026-11-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "4936b06a",
@@ -1116,7 +2376,7 @@
       "hiresFilename": "unnamed-press_a-certain-hunger.jpg",
       "thumbFilename": "unnamed-press_a-certain-hunger.webp",
       "dateDiscovered": "2026-11-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "8b6fce82",
@@ -1128,7 +2388,7 @@
       "hiresFilename": "unnamed-press_my-brilliant-career.jpg",
       "thumbFilename": "unnamed-press_my-brilliant-career.webp",
       "dateDiscovered": "2026-11-01",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     },
     {
       "id": "42082d48",
@@ -1140,7 +2400,7 @@
       "hiresFilename": "unnamed-press_under-the-greenwood-tree.jpg",
       "thumbFilename": "unnamed-press_under-the-greenwood-tree.webp",
       "dateDiscovered": "2026-11-08",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-11-15"
     }
   ]
 }
